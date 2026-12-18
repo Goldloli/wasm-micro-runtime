@@ -462,7 +462,7 @@ malloc_func(
 #if WASM_MEM_ALLOC_WITH_USER_DATA != 0
     void *user_data,
 #endif
-    unsigned int size)
+    size_t size)
 {
     return malloc(size);
 }
@@ -475,7 +475,7 @@ realloc_func(
 #if WASM_MEM_ALLOC_WITH_USER_DATA != 0
     void *user_data,
 #endif
-    void *ptr, unsigned int size)
+    void *ptr, size_t size)
 {
     return realloc(ptr, size);
 }

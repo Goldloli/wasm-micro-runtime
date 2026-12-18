@@ -189,9 +189,9 @@ typedef union MemAllocOption {
     struct {
         /* Used only with Alloc_With_Allocator. Base signatures, leading
            parameters depend on build options, see doc/build_wamr.md:
-           void *malloc_func(unsigned int size);
+           void *malloc_func(size_t size);
                allocate size bytes, return NULL on failure
-           void *realloc_func(void *ptr, unsigned int size);
+           void *realloc_func(void *ptr, size_t size);
                resize the block at ptr to size, ptr may be NULL and then
                behaves as malloc_func, return NULL on failure and keep the
                old block valid

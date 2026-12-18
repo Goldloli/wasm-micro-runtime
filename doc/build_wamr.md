@@ -584,8 +584,8 @@ The SIMDe library is pulled in automatically when both `WAMR_BUILD_SIMD` and `WA
 > With `WAMR_BUILD_ALLOC_WITH_USAGE` on, each callback takes a `mem_alloc_usage_t` as its first parameter:
 
 ```c
-void *malloc_func(mem_alloc_usage_t usage, void *user_data, unsigned int size);
-void *realloc_func(mem_alloc_usage_t usage, bool full_size_mmaped, void *user_data, void *ptr, unsigned int size);
+void *malloc_func(mem_alloc_usage_t usage, void *user_data, size_t size);
+void *realloc_func(mem_alloc_usage_t usage, bool full_size_mmaped, void *user_data, void *ptr, size_t size);
 void free_func(mem_alloc_usage_t usage, void *user_data, void *ptr);
 ```
 

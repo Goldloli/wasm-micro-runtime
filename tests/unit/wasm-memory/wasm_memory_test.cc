@@ -37,14 +37,14 @@ struct AllocCounters {
 AllocCounters g_counters;
 
 void *
-counting_malloc(unsigned int size)
+counting_malloc(size_t size)
 {
     g_counters.malloc_calls++;
     return malloc(size);
 }
 
 void *
-counting_realloc(void *ptr, unsigned int size)
+counting_realloc(void *ptr, size_t size)
 {
     g_counters.realloc_calls++;
     return realloc(ptr, size);

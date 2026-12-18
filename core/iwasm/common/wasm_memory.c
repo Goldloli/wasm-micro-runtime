@@ -47,7 +47,7 @@ static void *(*malloc_func)(
 #if WASM_MEM_ALLOC_WITH_USER_DATA != 0
     void *user_data,
 #endif
-    unsigned int size) = NULL;
+    size_t size) = NULL;
 
 static void *(*realloc_func)(
 #if WASM_MEM_ALLOC_WITH_USAGE != 0
@@ -56,7 +56,7 @@ static void *(*realloc_func)(
 #if WASM_MEM_ALLOC_WITH_USER_DATA != 0
     void *user_data,
 #endif
-    void *ptr, unsigned int size) = NULL;
+    void *ptr, size_t size) = NULL;
 
 static void (*free_func)(
 #if WASM_MEM_ALLOC_WITH_USAGE != 0

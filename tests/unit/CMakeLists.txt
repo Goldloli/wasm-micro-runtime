@@ -167,6 +167,7 @@ if(WAMR_BUILD_TARGET STREQUAL "X86_64" OR
   add_subdirectory(aot)
   add_subdirectory(custom-section)
   add_subdirectory(compilation)
+  add_subdirectory(mem-alloc/with-usage)
   add_subdirectory(memory64/atomic)
   add_subdirectory(memory64/base)
   add_subdirectory(posix-thread/hw-bound-check)
